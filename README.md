@@ -110,7 +110,7 @@ Coming Soon
 Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/MaskJam-GlobalGameJam.git
+git clone https://github.com/farrukhh31/MaskJam-GlobalGameJam.git
 ```
 
 Open the project using **Unity Hub** with the Unity version used during development.
